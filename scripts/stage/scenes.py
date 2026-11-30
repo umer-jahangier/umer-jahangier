@@ -38,13 +38,13 @@ THEMES = {
 }
 
 VARIANTS = {
-    "personal": dict(role="AI, Automation & Full-Stack Engineer",
+    "personal": dict(role="Principal Software Engineer · AI & Full-Stack",
                      line="Lahore, Pakistan · open to roles and projects"),
 }
 
 SHOWCASE = [
-    # Facts match the Europass CV (see PRODUCT.md): no claim here that the CV does not make.
-    ("AlphaVenue.ai", "Multi-tenant SaaS for wedding and event venues, as sole engineer: ELLA, an LLM assistant with 104 tools, RAG and an MCP server.",
+    # Facts match the CV and the timeline in PRODUCT.md: no claim here that the CV does not make.
+    ("AlphaVenue.ai", "Multi-tenant SaaS for wedding and event venues, which I built and lead: ELLA, an LLM assistant with 104 tools, RAG and an MCP server.",
      "Express · TypeScript · React · MongoDB · Redis · Qdrant · Pipecat", False),
     ("LogicOne Dialer", "AI sales-calling platform at logicone.ai, as primary engineer: predictive dialling, live call coaching, voice agents, Stripe Connect.",
      "Next.js · Prisma · PostgreSQL · Twilio · Pipecat · Gemini Live", False),

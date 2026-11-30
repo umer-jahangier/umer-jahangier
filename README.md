@@ -3,12 +3,12 @@
 <picture>
   <source media="(max-width: 600px)" srcset="dist/cover-personal-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="dist/cover-personal-dark.svg">
-  <img src="dist/cover-personal-light.svg" width="100%" alt="Muhammad Umer, AI, Automation and Full-Stack Engineer. The last 52 weeks drawn as a skyline: one building per week, lit windows for contributions, warm windows for private work.">
+  <img src="dist/cover-personal-light.svg" width="100%" alt="Muhammad Umer, Principal Software Engineer, AI and full-stack. The last 52 weeks drawn as a skyline: one building per week, lit windows for contributions, warm windows for private work.">
 </picture>
 
 <a href="mailto:umer.jahangier@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="dist/btn-email-dark.svg"><img src="dist/btn-email-light.svg" height="50" alt="Email umer.jahangier@gmail.com"></picture></a>&nbsp;<a href="https://umer-jahangier.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="dist/btn-site-dark.svg"><img src="dist/btn-site-light.svg" height="50" alt="Portfolio at umer-jahangier.github.io"></picture></a>&nbsp;<a href="https://www.linkedin.com/in/muhammad-umer-jahangier/"><picture><source media="(prefers-color-scheme: dark)" srcset="dist/btn-linkedin-dark.svg"><img src="dist/btn-linkedin-light.svg" height="50" alt="LinkedIn"></picture></a>&nbsp;<a href="https://instagram.com/umer_jahangier"><picture><source media="(prefers-color-scheme: dark)" srcset="dist/btn-instagram-dark.svg"><img src="dist/btn-instagram-light.svg" height="50" alt="Instagram"></picture></a>
 
-I build AI agents, automations and the full-stack products around them, from the first schema to the production deploy, and the platform underneath: Kubernetes, tenant isolation that fails closed, per-tenant usage metering. Building software since 2022, over two years of it for US companies. Almost all of it ships in private repositories, for clients and for products I own, so every chart here counts private work.
+I build AI agents, automations and the full-stack products around them, from the first schema to the production deploy, and the platform underneath: Kubernetes, tenant isolation that fails closed, per-tenant usage metering. I am a Principal Software Engineer at Kindwell Solutions and Logicbuilder.ai, with 7+ years of building software and 3+ years leading engineering for US companies. Almost all of my work ships in private repositories, for clients and for products I own, so every chart here counts private work.
 
 <picture>
   <source media="(max-width: 600px)" srcset="dist/rhythm-mobile.svg">

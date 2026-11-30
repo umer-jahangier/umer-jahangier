@@ -23,7 +23,7 @@ Each decides within seconds whether to scroll, and within a minute whether to ma
 
 ## Product Purpose
 
-Present Muhammad Umer (`umer-jahangier`, Lahore, Pakistan) as an **AI, Automation & Full-Stack Engineer** who ships production systems, and turn the visit into contact. Success is a visitor who leaves knowing what he builds, believing he has shipped it, and holding one way to reach him.
+Present Muhammad Umer (`umer-jahangier`, Lahore, Pakistan) as a **Principal Software Engineer** (AI-focused full-stack) who ships production systems, and turn the visit into contact. Success is a visitor who leaves knowing what he builds, believing he has shipped it, and holding one way to reach him.
 
 ## Positioning
 
@@ -38,17 +38,19 @@ Most of his output is private: 2,776 contributions in the last year, 1,697 of th
 
 ## Evidence on Hand
 
-Source of truth: the Europass CVs (Industry and Academic, 2026-09-28). Every public claim must match them.
+Source of truth: the confirmed timeline (30 Nov 2026) and the current CV. Every public claim must match them.
 
-- **AlphaVenue.ai** (Kindwell Solutions): sole engineer. Multi-tenant venue SaaS with 132 data models and 179 pages; ELLA LLM assistant with 104 tools, RAG (Qdrant) and an MCP server; Pipecat voice agent; native CRM.
+- **Timeline:** freelance software engineer Jan 2018 – Jan 2022; BS Computer Science, COMSATS, Feb 2018 – Mar 2022 (final-year drone RL project 2021–22, in AirSim; paper submitted to ADCAIJ Nov 2026); ArchiPartnerDesign Jul – Dec 2021; Kindwell Solutions & Logicbuilder.ai since Jan 2022: AI & Full-Stack Engineer to Oct 2023, Lead Software Engineer (Engineering Manager) Oct 2023 – Nov 2026, Principal Software Engineer since Nov 2026. 7+ years building software, 3+ years leading engineering.
+
+- **AlphaVenue.ai** (Kindwell Solutions): built it and leads it. Multi-tenant venue SaaS with 132 data models and 179 pages; ELLA LLM assistant with 104 tools, RAG (Qdrant) and an MCP server; Pipecat voice agent; native CRM.
 - **LogicOne Dialer**, logicone.ai (Logicbuilder.ai): primary engineer. Predictive dialling, live call coaching, voice agents, Stripe Connect. Next.js, Prisma, Twilio.
-- **Elio**, elio.care (ArchiPartnerDesign, 03/2024–12/2025): construction marketplace. Express, React + Vite, MongoDB, Socket.io, Flutter app.
+- **Elio**, elio.care (ArchiPartnerDesign, 07/2021–12/2021): construction marketplace. Express, React + Vite, MongoDB, Socket.io, Flutter app.
 - **RestaurantOS**: technical lead of four. 15 Spring Boot domain microservices, PostgreSQL RLS, OPA. Private repo; never link it.
-- **HRIA-DMS**: Electron app with a 169-endpoint API. **SocialSync**: co-developer. **AI take-off pipeline**: freelance.
+- **HRIA-DMS**: Electron app with a 169-endpoint API. **SocialSync**: co-developer. **AI take-off pipeline**: client project.
 - **Terra plugins**: 9 merged PRs to juno-fx/Terra-Official-Plugins (public).
 - **cursor-powered-up** and **domain-manager**: public.
 
-Never claim: over two years' experience stated as more; Next.js or React Native for Elio; SocialSync lead; take-off accuracy; commit counts on CVs. Absent, and not to be fabricated: testimonials, client logos, revenue or user counts.
+Never claim: "10+ years", "since 2022" as the start of his career, "two years of experience", a 2026 graduation, or Unreal Engine 5 for the drone project; Next.js or React Native for Elio; SocialSync lead; take-off accuracy; commit counts on CVs. Absent, and not to be fabricated: testimonials, client logos, revenue or user counts.
 
 ## Product Principles
 
